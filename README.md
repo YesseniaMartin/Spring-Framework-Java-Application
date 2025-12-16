@@ -11,14 +11,17 @@ mainscreen.html file
 Line 14, 19, 21, 53
 #### Changes: 
 Changed the title "Shop" name to "My Computer Hardware Shop". Changed the header h1 name from "Shop" to "Computer Hardware Shop". 
-Changed name h2 from "parts" to "PCs Parts". I also changed "Products" to "PCs Products",
+Changed name h2 from "Parts" to "PCs Parts". I also changed "Products" to "PCs Products",
 
 Note: Do not remove any elements that were included in the screen. You may add any additional elements you would like or any images, colors, and styles, although it is not required.
 #### The prompt:
 D.  Add an “About” page to the application to describe your chosen customer’s company to web viewers and include navigation to and from the “About” page and the main screen.
 #### File Name:
+mainscreen.html, about.html, and AboutController.java file
 #### Line Number:
+Line 19 - 21, 
 #### Changes:
+Added an About link to the navigation bar in mainscreen.html file and created the About page along with the corresponding AboutController.java file.
 
 #### The prompt:
 E.  Add a sample inventory appropriate for your chosen store to the application. You should have five parts and five products in your sample inventory and should not overwrite existing data in the database.
