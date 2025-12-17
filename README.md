@@ -28,7 +28,7 @@ E.  Add a sample inventory appropriate for your chosen store to the application.
 #### File Name:
 mainscreen.html file
 #### Line Number:
-No added line
+No lines added
 #### Changes:
 I added five parts and five products sample inventory for the computer hardware shop.
 
@@ -55,8 +55,23 @@ G.  Modify the parts to track maximum and minimum inventory by doing the followi
 •  Rename the file the persistent storage is saved to.
 •  Modify the code to enforce that the inventory is between or at the minimum and maximum value.
 #### File Name:
+Part.java file, InhousePartForm.html, OutsourcePartForm.html, BootStrapData.java, application.properties file, AddInhousePartController.java, AddOutsourcedPartController
 #### Line Number:
+Line 32 - 37, 58 - 76, and 117 - 122
+Line 25 - 27
+Line 26 -29
+Line 60 - 62
+Line 6
+Line 45 - 61
+Line 46 - 62
+
 #### Changes:
+Added maximum and minimum inventory fields, along with constructors, getters, and setters, to the Part entity.
+Updated InhousePartForm.html by adding p and input tags after the Inventory field to capture minimum and maximum values.
+Updated OutsourcedPartForm.html by adding p and input tags after the Inventory field to capture minimum and maximum values.
+Added getMaxInv, getMinInv, setMinInv, and setMaxInv methods to support the new inventory fields.
+Modified the application.properties file to rename the database.
+Enforced inventory constraints by ensuring the inventory value is between (or equal to) the minimum and maximum values using conditional checks in the PostMapping methods of both AddInhousePartController and AddOutsourcedPartController.
 
 #### The prompt:
 H.  Add validation for between or at the maximum and minimum fields. The validation must include the following:

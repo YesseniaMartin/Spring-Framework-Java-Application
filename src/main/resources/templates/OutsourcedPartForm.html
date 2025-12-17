@@ -24,7 +24,11 @@
 
     <p><input type="text" th:field="*{companyName}" placeholder="Company Name" class="form-control mb-4 col-4"/></p>
 
-<p><input type="submit" value="Submit" /></p>
+    <p>Minimum Inventory<input type="number" th:field="*{minInv}" placeholder="Minimum Inventory" /></p>
+    <p>Maximum Inventory<input type="number" th:field="*{maxInv}" placeholder="Maximum Inventory" /></p>
+
+
+    <p><input type="submit" value="Submit" /></p>
 </form>
 <a href="http://localhost:8080/">Link
     to Main Screen</a>

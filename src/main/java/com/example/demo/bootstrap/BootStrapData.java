@@ -57,7 +57,9 @@ public class BootStrapData implements CommandLineRunner {
         */
         List<OutsourcedPart> outsourcedParts=(List<OutsourcedPart>) outsourcedPartRepository.findAll();
         for(OutsourcedPart part:outsourcedParts){
-            System.out.println(part.getName()+" "+part.getCompanyName());
+            part.setMinInv(0);
+            part.setMaxInv(50);
+            System.out.println(part.getName()+" "+part.getCompanyName()+" "+part.getMaxInv()+" "+part.getMinInv());
         }
 
         /*

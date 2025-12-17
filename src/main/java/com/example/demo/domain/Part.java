@@ -29,6 +29,12 @@ public abstract class Part implements Serializable {
     @Min(value = 0, message = "Inventory value must be positive")
     int inv;
 
+    @Column(name = "min_inventory")
+    private int minInv;
+
+    @Column(name = "max_inventory")
+    private int maxInv;
+
     @ManyToMany
     @JoinTable(name="product_part", joinColumns = @JoinColumn(name="part_id"),
             inverseJoinColumns=@JoinColumn(name="product_id"))
@@ -48,6 +54,25 @@ public abstract class Part implements Serializable {
         this.name = name;
         this.price = price;
         this.inv = inv;
+    }
+
+    public Part(long id, String name, double price, int inv, int maxInv, int minInv) {
+        this.id = id;
+        this.name = name;
+        this.price = price;
+        this.inv = inv;
+        this.maxInv = maxInv;
+        this.minInv = minInv;
+    }
+
+    public Part(long id, String name, double price, int inv, int maxInv, int minInv, Set<Product> products) {
+        this.id = id;
+        this.name = name;
+        this.price = price;
+        this.inv = inv;
+        this.maxInv = maxInv;
+        this.minInv = minInv;
+        this.products = products;
     }
 
     public long getId() {
@@ -89,6 +114,12 @@ public abstract class Part implements Serializable {
     public void setProducts(Set<Product> products) {
         this.products = products;
     }
+
+    public int getMinInv() { return minInv; }
+    public void setMinInv(int minInv) { this.minInv = minInv; }
+
+    public int getMaxInv() { return maxInv; }
+    public void setMaxInv(int maxInv) { this.maxInv = maxInv; }
 
     public String toString(){
         return this.name;
