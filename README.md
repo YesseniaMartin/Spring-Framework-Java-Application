@@ -19,15 +19,18 @@ D.  Add an “About” page to the application to describe your chosen customer�
 #### File Name:
 mainscreen.html, about.html, and AboutController.java file
 #### Line Number:
-Line 19 - 21, 
+Line 19 - 21
 #### Changes:
 Added an About link to the navigation bar in mainscreen.html file and created the About page along with the corresponding AboutController.java file.
 
 #### The prompt:
 E.  Add a sample inventory appropriate for your chosen store to the application. You should have five parts and five products in your sample inventory and should not overwrite existing data in the database.
 #### File Name:
+mainscreen.html file
 #### Line Number:
+No added line
 #### Changes:
+I added five parts and five products sample inventory for the computer hardware shop.
 
 Note: Make sure the sample inventory is added only when both the part and product lists are empty. When adding the sample inventory appropriate for the store, the inventory is stored in a set so duplicate items cannot be added to your products. When duplicate items are added, make a “multi-pack” part.
 
@@ -37,8 +40,12 @@ F.  Add a “Buy Now” button to your product list. Your “Buy Now” button m
 • The button should decrement the inventory of that product by one. It should not affect the inventory of any of the associated parts.
 •  Display a message that indicates the success or failure of a purchase.
 #### File Name:
+mainscreen.html and MainScreenController.java file
 #### Line Number:
+Line  88 - 89, 17 - 19, 56 - 75
 #### Changes:
+Added a “Buy Now” button next to the Update and Delete buttons. Added a div to display success and failure messages at the top of the main screen page. 
+I also added a GetMapping for the /buyProduct method in the MainScreenController.
 
 #### The prompt:
 G.  Modify the parts to track maximum and minimum inventory by doing the following:

@@ -10,6 +10,7 @@ import org.springframework.data.repository.query.Param;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.servlet.mvc.support.RedirectAttributes;
 
 import java.util.List;
 
@@ -51,5 +52,25 @@ public class MainScreenControllerr {
         theModel.addAttribute("products", productList);
         theModel.addAttribute("productkeyword",productkeyword);
         return "mainscreen";
+    }
+    @GetMapping("/buyProduct")
+    public String buyProduct(@Param("productID") Long productID,
+                             RedirectAttributes redirectAttributes) {
+
+        Product product = productService.findById(productID.intValue());
+
+        if (product.getInv() > 0) {
+            product.setInv(product.getInv() - 1);
+            productService.save(product);
+            redirectAttributes.addFlashAttribute(
+                    "message", "Purchase successful! Inventory updated."
+            );
+        } else {
+            redirectAttributes.addFlashAttribute(
+                    "message", "Purchase failed. Product is out of stock."
+            );
+        }
+
+        return "redirect:/mainscreen";
     }
 }
