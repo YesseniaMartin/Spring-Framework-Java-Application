@@ -138,6 +138,46 @@ class PartTest {
     }
 
     @Test
+    void testMinInventoryInhousePart() {
+        InhousePart partIn = new InhousePart();
+        int minInv = 5;
+
+        partIn.setMinInv(minInv);
+
+        assertEquals(minInv, partIn.getMinInv());
+    }
+
+    @Test
+    void testMinInventoryOutsourcedPart() {
+        OutsourcedPart partOut = new OutsourcedPart();
+        int minInv = 3;
+
+        partOut.setMinInv(minInv);
+
+        assertEquals(minInv, partOut.getMinInv());
+    }
+
+    @Test
+    void testMaxInventoryInhousePart() {
+        InhousePart partIn = new InhousePart();
+        int maxInv = 50;
+
+        partIn.setMaxInv(maxInv);
+
+        assertEquals(maxInv, partIn.getMaxInv());
+    }
+
+    @Test
+    void testMaxInventoryOutsourcedPart() {
+        OutsourcedPart partOut = new OutsourcedPart();
+        int maxInv = 100;
+
+        partOut.setMaxInv(maxInv);
+
+        assertEquals(maxInv, partOut.getMaxInv());
+    }
+
+    @Test
     void testEquals() {
         partIn.setId(1l);
         Part newPartIn=new InhousePart();

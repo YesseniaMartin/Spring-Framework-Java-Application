@@ -92,8 +92,11 @@ Revised the error message in ValidEnufParts.java to display “Cannot add or upd
 #### The prompt:
 I.  Add at least two unit tests for the maximum and minimum fields to the PartTest class in the test package.
 #### File Name:
+PartTest.java file
 #### Line Number:
+Line 139 - 178
 #### Changes:
+Unit tests were added to the PartTest class to verify the minimum and maximum inventory fields.
 
 #### The prompt:
 J.  Remove the class files for any unused validators in order to clean your code.
