@@ -79,8 +79,15 @@ H.  Add validation for between or at the maximum and minimum fields. The validat
 •  Display error messages for low inventory when adding and updating products lowers the part inventory below the minimum.
 •  Display error messages when adding and updating parts if the inventory is greater than the maximum.
 #### File Name:
+AddInhousePartController.java, AddOutsourcedPartController, enufPartsValidator.java, ValidEnufParts.java
 #### Line Number:
+Line 45 - 60 and 49 and 58
+Line 35 - 43
+Line 20
 #### Changes:
+Added validation checks for minimum and maximum inventory values in both AddInhousePartController and AddOutsourcedPartController.
+Updated the isValid method in EnufPartsValidator.java to ensure parts do not fall below the minimum inventory level.
+Revised the error message in ValidEnufParts.java to display “Cannot add or update product…”, ensuring the message appears correctly during both add and update operations.
 
 #### The prompt:
 I.  Add at least two unit tests for the maximum and minimum fields to the PartTest class in the test package.

@@ -42,23 +42,22 @@ public class AddOutsourcedPartController {
         theModel.addAttribute("outsourcedpart",part);
         if(bindingResult.hasErrors()){
             return "OutsourcedPartForm";
-        }
-        if (part.getInv() < part.getMinInv()) {
+        }if (part.getInv() < part.getMinInv()) {
             bindingResult.rejectValue(
                     "inv",
-                    "error.inhousepart",
-                    "Inventory cannot be less than minimum inventory."
+                    "error.outsourcedpart",
+                    "Inventory cannot be less than the minimum inventory."
             );
-            return "InhousePartForm";
+            return "OutsourcedPartForm";
         }
 
         if (part.getInv() > part.getMaxInv()) {
             bindingResult.rejectValue(
                     "inv",
-                    "error.inhousepart",
-                    "Inventory cannot exceed maximum inventory."
+                    "error.outsourcedpart",
+                    "Inventory cannot exceed the maximum inventory."
             );
-            return "InhousePartForm";
+            return "OutsourcedPartForm";
         }
         else{
         OutsourcedPartService repo=context.getBean(OutsourcedPartServiceImpl.class);

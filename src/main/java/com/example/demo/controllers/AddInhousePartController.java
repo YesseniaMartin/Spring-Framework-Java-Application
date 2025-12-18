@@ -46,7 +46,7 @@ public class AddInhousePartController{
             theBindingResult.rejectValue(
                     "inv",
                     "error.inhousepart",
-                    "Inventory cannot be less than minimum inventory."
+                    "Inventory cannot be less than the minimum inventory."
             );
             return "InhousePartForm";
         }
@@ -55,16 +55,15 @@ public class AddInhousePartController{
             theBindingResult.rejectValue(
                     "inv",
                     "error.inhousepart",
-                    "Inventory cannot exceed maximum inventory."
+                    "Inventory cannot exceed the maximum inventory."
             );
             return "InhousePartForm";
         }
-        else{
-        InhousePartService repo=context.getBean(InhousePartServiceImpl.class);
-        InhousePart ip=repo.findById((int)part.getId());
-        if(ip!=null)part.setProducts(ip.getProducts());
+        else {
+            InhousePartService repo = context.getBean(InhousePartServiceImpl.class);
+            InhousePart ip = repo.findById((int) part.getId());
+            if (ip != null) part.setProducts(ip.getProducts());
             repo.save(part);
-
         return "confirmationaddpart";}
     }
 
