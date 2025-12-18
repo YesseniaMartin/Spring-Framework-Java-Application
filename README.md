@@ -31,6 +31,8 @@ mainscreen.html file
 No lines added
 #### Changes:
 I added five parts and five products sample inventory for the computer hardware shop.
+Parts: CPU, Motherboard, RAM, GPU, Power Supply Unit, Storage Drives
+Products: Prebuilt Desktop PCs, Laptops, Gaming & Entertainment, Storage Products, Bundled Kits, Accessories & Peripherals
 
 Note: Make sure the sample inventory is added only when both the part and product lists are empty. When adding the sample inventory appropriate for the store, the inventory is stored in a set so duplicate items cannot be added to your products. When duplicate items are added, make a “multi-pack” part.
 
@@ -101,5 +103,8 @@ Unit tests were added to the PartTest class to verify the minimum and maximum in
 #### The prompt:
 J.  Remove the class files for any unused validators in order to clean your code.
 #### File Name:
+DeletePartValidator.java file
 #### Line Number:
+No line the file was deleted
 #### Changes:
+Used the IntelliJ's Find Usage tool to delete the file in the validator folder DeletePartValidator.java file not being used. 
